@@ -5,15 +5,15 @@ The "First issue" project is **important** once it helps early open-source contr
 
 # The project was chosen since:
 
-### [1. Is currently **alive** (the last commit was 2 days ago)](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-1)
+#### [1. Is currently **alive** (the last commit was 2 days ago)](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-1)
 
-### [2. It communicates well with people who make questions on the issues, as we can see in the time between question and answer](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-2)
+#### [2. It communicates well with people who make questions on the issues, as we can see in the time between question and answer](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-2)
 
-### [3. Has technologies with which the team is comfortable to work.](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-3)
+#### [3. Has technologies with which the team is comfortable to work.](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-3)
 
-### 4. It's currently in development and accepting new issues/functionalities
+#### 4. It's currently in development and accepting new issues/functionalities
 
-### [5. It has enough issues for the team to contribute](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-4)
+#### [5. It has enough issues for the team to contribute](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-4)
 
 
 # Index

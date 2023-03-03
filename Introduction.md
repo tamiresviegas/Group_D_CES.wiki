@@ -1,3 +1,4 @@
+# Contex
 **Context:** The current repo is being developed in the discipline of CES: Comprehension and Evolution of Software.
 
 The "First issue" project is **important** once it helps early open-source contributors make their first step. This is done through a **website** that hosts good repositories for beginners, providing an easy search and access to good first projects. Therefore, this repository is **suitable for** people who want to start their journey in the open-source world but don't know where to look.

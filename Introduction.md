@@ -5,7 +5,7 @@ The "First issue" project is **important** once it helps early open-source contr
 
 # The project was chosen since:
 
-#### [1. Is currently **alive** (the last commit was 2 days ago)](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-1)
+#### [1. Is currently **alive** (the last commit was 2 days ago)](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction#index-1)
 
 #### [2. It communicates well with people who make questions on the issues, as we can see in the time between question and answer](https://github.com/tamiresviegas/Group_D_CES/wiki/Introduction/_edit#index-2)
 

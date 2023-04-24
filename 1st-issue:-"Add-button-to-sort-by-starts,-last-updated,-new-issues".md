@@ -1,1 +1,23 @@
-## Issue
+# Issue
+
+{Identify the issue using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.}
+
+# Requirements
+
+{If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can tell it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.}
+
+# Source Code Files
+
+{List the names of the files and code fragments, directly and indirectly, involved with the issue.}
+
+# Design of the Fix
+
+{Do a short UML diagram that helps illustrate how you plan to fix the problem. You may use one or all UML diagrams (classes, sequence, states, etc.)}
+
+# Fix Source Code
+
+{Describe the code you wrote to resolve the issue, packaging it as a patch file.}
+
+# Submit the fix
+
+{Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.}

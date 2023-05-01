@@ -1,16 +1,32 @@
 # Issue
 
-{Identify the issue using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.}
-
 The repository chosen as described in the home on GitHub was FirstIssues, one of the 3 issues chosen was the functionality to sort the Issues on the screen by date, star and the internal Issues. The dynamics of the page was complicated to understand because the route worked with dynamic values and the structure adopted by the author did not redirect to the home page. To work according to the structure imposed by the author, it was necessary to create two ordering buttons and then click on the name FirstIssue again to redirect the home with the chosen ordering.
 
 # Requirements
 
-{If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can tell it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.}
+<img width="619" alt="image" src="https://user-images.githubusercontent.com/8641078/235544291-992dfc31-f328-48e1-aba9-80c57fa5702e.png">
+
+
+The functionality created to solve the open issue was "Order by sort", illustrated in the user case in yellow.
+
+<img width="392" alt="image" src="https://user-images.githubusercontent.com/8641078/235545219-c76a88c0-e973-4838-9744-f155d78feea8.png">
+
+
+Page with the new buttons that perform the action of sorting the Issues by last date and stars.
+
+<img width="590" alt="image" src="https://user-images.githubusercontent.com/8641078/235545921-c94f63dc-f97e-42d0-840c-b007f799ce97.png">
+
 
 # Source Code Files
 
-{List the names of the files and code fragments, directly and indirectly, involved with the issue.}
+Changed Files:
+
+* first-issue\pages\language[tag].tsx
+* first-issue\pages\topic[tag].tsx
+* first-issue\pages\search[tag].tsx
+* first-issue\pages\index.tsx
+* first-issue\components\Sidebar.tsx
+* first-issue\components\RepositoryList.tsx
 
 # Design of the Fix
 

@@ -16,7 +16,7 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 5. Execute "npm run export" - a ".out" folder is generated, it contains the static website.
 6. cd to the .\out\folder.
 7. Execute "npx serve" - once executed the static website is launched. 
-8. Once accessing the launched website, select a language or a topic
+8. Once accessing the launched website, select a language or a topic, reload the page and the 404 error appears.
 
 
 **{ADD THE IMAGES}**
@@ -42,3 +42,15 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 # Submit the fix
 
 {Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.}
+
+# Index
+
+## Index 1 - delete prebuild parameter from  package.json
+
+## Index 2 - add images: {unoptimized: true} to next.config.js
+
+## Index 3 - launched server
+
+## Index 4 - error execution: language
+
+## Index 5 - error execution: topic

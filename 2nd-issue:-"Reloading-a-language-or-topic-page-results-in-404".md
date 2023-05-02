@@ -16,6 +16,8 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 5. Execute "npm run export" - a ".out" folder is generated, it contains the static website.
 6. cd to the .\out\folder.
 7. Execute "npx serve" - once executed the static website is launched. 
+8. Once accessing the launched website, select a language or a topic
+
 
 **{ADD THE IMAGES}**
 

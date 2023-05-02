@@ -40,7 +40,7 @@ With this done we were able to proceed with the issue.
 
 # Design of the Fix
 
-{Do a short UML diagram that helps illustrate how you plan to fix the problem. You may use one or all UML diagrams (classes, sequence, states, etc.)}
+This issue reflects upon a bug fix when loading a page, therefore, we consider that this fix can not be represented through diagrams.
 
 # Fix Source Code
 

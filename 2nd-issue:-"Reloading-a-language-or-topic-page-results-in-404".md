@@ -1,13 +1,6 @@
 # Issue
 
-Issue Identification: [Reloading a language or topic page results in 404  #25](https://github.com/lucavallin/first-issue/issues/25)
-
-### Communication with the repo owner
-
-A lot of communication was made between us, as contributors, and the repository owner, as this repo is an active one (as seen on the ["Home"](https://github.com/tamiresviegas/Group_D_CES/wiki#contex) Page).
-
-- At first, we were trying to simulate the bug in a development environment - the owner said that we had to deploy the project as a static website.
-- While trying to deploy as a static website we had authorization issues with Octokit API
+### Issue Identification: [Reloading a language or topic page results in 404  #25](https://github.com/lucavallin/first-issue/issues/25)
 
 ### Description:
 
@@ -25,13 +18,25 @@ A lot of communication was made between us, as contributors, and the repository 
 7. Execute "npx serve" - once executed the static website is launched. [Index 3 - launched server](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-3---launched-server) 
 8. Once accessing the launched website, select a language or a topic, reload the page and the 404 error appears. [Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-4---error-execution-language) and [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-5---error-execution-topic)
 
+### Communication with the repo owner
+
+A lot of communication was made between us, as contributors, and the repository owner, as this repo is an active one (as seen on the ["Home"](https://github.com/tamiresviegas/Group_D_CES/wiki#contex) Page) we were able to have quick feedback.
+
+- At first, we were trying to simulate the bug in a development environment - the owner said that we had to deploy the project as a static website.
+- While trying to deploy as a static website we had authorization issues with Octokit API - the number of requests was being exceeded. Therefore, the owner suggested removing the prebuilt script from the package.json.
+
+With this done we were able to proceed with the issue.
+
 # Requirements
 
-{If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can tell it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.}
+"The website should be able to filter repositories by programming language."
+"The website should be able to filter repositories by topic."
 
 # Source Code Files
 
-{List the names of the files and code fragments, directly and indirectly, involved with the issue.}
+**Changed Files:** 
+- [tag].tsx file (C:\first-issue\pages\language\[tag].tsx) 
+- [tag].tsx (C:\first-issue\pages\topic\[tag].tsx)
 
 # Design of the Fix
 
@@ -39,6 +44,21 @@ A lot of communication was made between us, as contributors, and the repository 
 
 # Fix Source Code
 
+## Reload of language-filtered repositories on the static website
+
+Before the current implementation, the method **"getServerSideProps"** was used to get the repositories with a certain language. This method renders data at every request and, as it runs on the server side and not on the browser, once the site was statically deployed a 404 error was sent.
+
+With this being said, **"getStaticProps"** was used instead. This method fetches the data and generates the HTML pages on the server and cashes it. This way, when we navigate to the language filter page on the website, the cached HTML pages are served directly to the user.
+
+This new method requires a second one: **"getStaticPaths"**. This second method is responsible for indicating which paths should be created on build time and what to do when a certain page doesn't exist (fallback parameter). 
+
+With this being done, if we try to perform the previously detected bug we can see that it's now solved.
+
+## Reload the topic-filtered repositories on the static website
+
+The same approach as the one above was performed, but this time on the file: C:\first-issue\pages\topic\[tag].tsx, "getStaticProps" and getStaticPaths were added and once executing the code and performing the same steps as the ones described on the bug, we can see the it no longer occurs.
+
+**{PATCH FILE???}**
 {Describe the code you wrote to resolve the issue, packaging it as a patch file.}
 
 # Submit the fix

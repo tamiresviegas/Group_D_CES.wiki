@@ -96,5 +96,13 @@ The same approach as the one above was performed, but this time on the file: C:\
 
 ![image](https://user-images.githubusercontent.com/58510995/235732657-0ec94cde-418b-454d-96e7-7a6ed686f583.png)
 
+## [Index 6 - Fix Bug: Language]
+
+
+## [Index 7 - Fix Bug: Topic]
+
+
+
+
 
 

@@ -62,12 +62,9 @@ The same approach as the one above was performed, but this time on the file: C:\
 
 The code for this fix and the proof that it solved the problem can be seen on [index 7](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-7---fix-bug-topic).
 
-**{PATCH FILE???}**
-{Describe the code you wrote to resolve the issue, packaging it as a patch file.}
-
 # Submit the fix
 
-{Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.}
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes) and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the index
 
 # Index
 
@@ -101,12 +98,19 @@ The code for this fix and the proof that it solved the problem can be seen on [i
 ![image](https://user-images.githubusercontent.com/58510995/235732657-0ec94cde-418b-454d-96e7-7a6ed686f583.png)
 
 ## [Index 6 - Fix Bug: Language]
-
+![image](https://user-images.githubusercontent.com/58510995/235788947-9082bd98-1c0b-4d84-b339-ae9ffe21db74.png)
+![image](https://user-images.githubusercontent.com/58510995/235788964-f793c282-2a5c-4f22-8172-c589f951f663.png)
+![image](https://user-images.githubusercontent.com/58510995/235788985-485df4d9-7462-470f-ba6f-a4fdda849efb.png)
+![image](https://user-images.githubusercontent.com/58510995/235789010-50594c9d-d40d-4620-8e3e-1820b11fc1fe.png)
+![image](https://user-images.githubusercontent.com/58510995/235789024-bc5fca1a-427d-40bc-a323-af0069bea6bb.png)
+![image](https://user-images.githubusercontent.com/58510995/235789042-488d53b4-13ad-4813-bc4b-7310b1577468.png)
 
 ## [Index 7 - Fix Bug: Topic]
+![image](https://user-images.githubusercontent.com/58510995/235789059-416db52d-a642-4211-99d3-585548a950b1.png)
+![image](https://user-images.githubusercontent.com/58510995/235789078-f9ff3828-9a82-4906-a6a1-e4d7c366bd50.png)
+![image](https://user-images.githubusercontent.com/58510995/235789087-bc49751e-04ec-41fc-8453-6a6ec8ba43ce.png)
+![image](https://user-images.githubusercontent.com/58510995/235789120-e816fcc7-58ee-46f6-8ae9-3cbf2432b700.png)
+![image](https://user-images.githubusercontent.com/58510995/235789133-dafeef86-03bf-4b5d-9803-167f9e39500f.png)
+![image](https://user-images.githubusercontent.com/58510995/235789144-52cd8ab5-d15e-4080-94e5-2d7e44cd5f2f.png)
 
-
-
-
-
-
+## [Index 8 - Pull Request from Forked Repo]

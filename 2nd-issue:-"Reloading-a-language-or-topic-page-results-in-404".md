@@ -1,5 +1,24 @@
 # Issue
 
+Issue Identification: [Reloading a language or topic page results in 404  #25](https://github.com/lucavallin/first-issue/issues/25)
+
+### Description:
+
+**Problem:** In production (when the site is deployed statically), when a language-specific or topic-specific page is selected and reloaded, it returns 404 status.
+
+**Problem Background:** A previous contributor had already tried to solve this bug but his solution was not appropriate since it only worked on dynamic websites and not static ones, not being suitable for the problem described above. This contributor used "getServersideProp" which does not work when the site is being exported as a static HTML - [Fixed reload 404 error. Implemented getServersideProps() to access content #68](https://github.com/lucavallin/first-issue/pull/68)
+
+**Simulate the Bug:** The code must be exported as a static website to simulate the bug. Therefore, running just as "npm run dev" won't work.
+1. Execute "npm i"
+2. Go to "package.json" and delete the "prebuild" script.
+3. Go to "next.config.js" and add the parameter images: {unoptimized: true}
+4. Execute "npm run build"
+5. Execute "npm run export" - a ".out" folder is generated, it contains the static website.
+6. cd to the .\out\folder.
+7. Execute "npx serve" - once executed the static website is launched. 
+
+**{ADD THE IMAGES}**
+
 {Identify the issue using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.}
 
 # Requirements

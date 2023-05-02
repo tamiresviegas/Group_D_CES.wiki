@@ -64,7 +64,7 @@ The code for this fix and the proof that it solved the problem can be seen on [i
 
 # Submit the fix
 
-To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes) and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the index
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 8](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-8---pull-request-from-forked-repo).
 
 # Index
 
@@ -81,7 +81,7 @@ To submit the fix the owners' repo was forked, cloned to the local computer, cha
 
 ![image](https://user-images.githubusercontent.com/58510995/235732177-adffc1df-42a8-41e6-a604-32e4fc67384d.png)
 
-## [Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
+## [Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)(https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
 ![image](https://user-images.githubusercontent.com/58510995/235732297-0f904235-73cc-4929-a75e-44e9a16fbb1e.png)
 
@@ -89,7 +89,7 @@ To submit the fix the owners' repo was forked, cloned to the local computer, cha
 
 ![image](https://user-images.githubusercontent.com/58510995/235732450-e23d929d-dbf8-4b61-ae60-34ad0ef3c2e2.png)
 
-## [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
+## [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)(https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
 ![image](https://user-images.githubusercontent.com/58510995/235732589-71184bb3-ce5e-4692-86fd-422143fc4346.png)
 
@@ -97,7 +97,7 @@ To submit the fix the owners' repo was forked, cloned to the local computer, cha
 
 ![image](https://user-images.githubusercontent.com/58510995/235732657-0ec94cde-418b-454d-96e7-7a6ed686f583.png)
 
-## [Index 6 - Fix Bug: Language]
+## [Index 6 - Fix Bug: Language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#reload-of-language-filtered-repositories-on-the-static-website)
 ![image](https://user-images.githubusercontent.com/58510995/235788947-9082bd98-1c0b-4d84-b339-ae9ffe21db74.png)
 ![image](https://user-images.githubusercontent.com/58510995/235788964-f793c282-2a5c-4f22-8172-c589f951f663.png)
 ![image](https://user-images.githubusercontent.com/58510995/235788985-485df4d9-7462-470f-ba6f-a4fdda849efb.png)
@@ -105,7 +105,7 @@ To submit the fix the owners' repo was forked, cloned to the local computer, cha
 ![image](https://user-images.githubusercontent.com/58510995/235789024-bc5fca1a-427d-40bc-a323-af0069bea6bb.png)
 ![image](https://user-images.githubusercontent.com/58510995/235789042-488d53b4-13ad-4813-bc4b-7310b1577468.png)
 
-## [Index 7 - Fix Bug: Topic]
+## [Index 7 - Fix Bug: Topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#reload-the-topic-filtered-repositories-on-the-static-website)
 ![image](https://user-images.githubusercontent.com/58510995/235789059-416db52d-a642-4211-99d3-585548a950b1.png)
 ![image](https://user-images.githubusercontent.com/58510995/235789078-f9ff3828-9a82-4906-a6a1-e4d7c366bd50.png)
 ![image](https://user-images.githubusercontent.com/58510995/235789087-bc49751e-04ec-41fc-8453-6a6ec8ba43ce.png)
@@ -114,3 +114,8 @@ To submit the fix the owners' repo was forked, cloned to the local computer, cha
 ![image](https://user-images.githubusercontent.com/58510995/235789144-52cd8ab5-d15e-4080-94e5-2d7e44cd5f2f.png)
 
 ## [Index 8 - Pull Request from Forked Repo]
+
+![image](https://user-images.githubusercontent.com/58510995/235790810-822b52d2-43f5-4d62-a485-0a404248725c.png)
+![image](https://user-images.githubusercontent.com/58510995/235790830-2ab31a3f-edc2-4a28-b875-bdf9a65c2295.png)
+![image](https://user-images.githubusercontent.com/58510995/235790850-ee070b86-1c22-440e-aa7b-72627a26875b.png)
+

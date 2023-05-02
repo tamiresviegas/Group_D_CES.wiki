@@ -54,9 +54,13 @@ This new method requires a second one: **"getStaticPaths"**. This second method 
 
 With this being done, if we try to perform the previously detected bug we can see that it's now solved.
 
+The code for this fix and the proof that it solved the problem can be seen on [index 6](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-6---fix-bug-language).
+
 ## Reload the topic-filtered repositories on the static website
 
-The same approach as the one above was performed, but this time on the file: C:\first-issue\pages\topic\[tag].tsx, "getStaticProps" and getStaticPaths were added and once executing the code and performing the same steps as the ones described on the bug, we can see the it no longer occurs.
+The same approach as the one above was performed, but this time on the file: C:\first-issue\pages\topic\[tag].tsx, "getStaticProps" and getStaticPaths were added and once executing the code and performing the same steps as the ones described on the bug, we can see it no longer occurs.
+
+The code for this fix and the proof that it solved the problem can be seen on [index 7](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-7---fix-bug-topic).
 
 **{PATCH FILE???}**
 {Describe the code you wrote to resolve the issue, packaging it as a patch file.}

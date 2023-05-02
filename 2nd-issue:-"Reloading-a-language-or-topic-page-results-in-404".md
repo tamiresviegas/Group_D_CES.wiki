@@ -10,24 +10,14 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 
 **Simulate the Bug:** The code must be exported as a static website to simulate the bug. Therefore, running just as "npm run dev" won't work.
 1. Execute "npm i"
-2. Go to "package.json" and delete the "prebuild" script. 
-
-[Index 1 - delete prebuild parameter from package.json](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-1---delete-prebuild-parameter-from--packagejson)
-
-3. Go to "next.config.js" and add the parameter images: {unoptimized: true}. 
-
-[Index 2 - add images: {unoptimized: true} to next.config.js](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-2---add-images-unoptimized-true-to-nextconfigjs)
-
+2. Go to "package.json" and delete the "prebuild" script. [Index 1 - delete prebuild parameter from package.json](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-1---delete-prebuild-parameter-from--packagejson)
+3. Go to "next.config.js" and add the parameter images: {unoptimized: true}. [Index 2 - add images: {unoptimized: true} to next.config.js](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-2---add-images-unoptimized-true-to-nextconfigjs)
 4. Execute "npm run build"
 5. Execute "npm run export" - a ".out" folder is generated, it contains the static website.
 6. cd to the .\out\folder.
-7. Execute "npx serve" - once executed the static website is launched. 
+7. Execute "npx serve" - once executed the static website is launched. [Index 3 - launched server](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-3---launched-server) 
 
-[Index 3 - launched server](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-3---launched-server) 
-
-8. Once accessing the launched website, select a language or a topic, reload the page and the 404 error appears. 
-
-[Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-4---error-execution-language) and [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-5---error-execution-topic)
+8. Once accessing the launched website, select a language or a topic, reload the page and the 404 error appears. [Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-4---error-execution-language) and [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-5---error-execution-topic)
 
 
 **{ADD THE IMAGES}**

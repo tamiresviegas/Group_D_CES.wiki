@@ -4,7 +4,10 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 
 # Communication with the repo owner
 
-A lot of communication was made between us, as contributors, and the repository owner, as this repo is an active one (as seen on the ["Home"](https://github.com/tamiresviegas/Group_D_CES/wiki#contex) Page) 
+A lot of communication was made between us, as contributors, and the repository owner, as this repo is an active one (as seen on the ["Home"](https://github.com/tamiresviegas/Group_D_CES/wiki#contex) Page).
+
+- At first, we were trying to simulate the bug in a development environment - the owner said that we had to deploy the project as a static website.
+- While trying to deploy as a static website we had authorization issues with Octokit API
 
 ### Description:
 

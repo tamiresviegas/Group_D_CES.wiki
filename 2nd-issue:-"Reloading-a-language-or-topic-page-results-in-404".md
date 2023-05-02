@@ -16,7 +16,6 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 5. Execute "npm run export" - a ".out" folder is generated, it contains the static website.
 6. cd to the .\out\folder.
 7. Execute "npx serve" - once executed the static website is launched. [Index 3 - launched server](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-3---launched-server) 
-
 8. Once accessing the launched website, select a language or a topic, reload the page and the 404 error appears. [Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-4---error-execution-language) and [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#index-5---error-execution-topic)
 
 
@@ -48,10 +47,32 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 
 ## [Index 1 - delete prebuild parameter from  package.json](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
+![image](https://user-images.githubusercontent.com/58510995/235732047-7f990ef8-15e5-4a76-a9d4-b1e30842ae08.png)
+
+
 ## [Index 2 - add images: {unoptimized: true} to next.config.js](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
+
+![image](https://user-images.githubusercontent.com/58510995/235732120-81aa5275-66c7-405e-90f3-10fb319008c1.png)
 
 ## [Index 3 - launched server](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
+![image](https://user-images.githubusercontent.com/58510995/235732177-adffc1df-42a8-41e6-a604-32e4fc67384d.png)
+
 ## [Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
+![image](https://user-images.githubusercontent.com/58510995/235732297-0f904235-73cc-4929-a75e-44e9a16fbb1e.png)
+
+![image](https://user-images.githubusercontent.com/58510995/235732381-71632337-016a-4794-8cc9-3c2f1d9cef5c.png)
+
+![image](https://user-images.githubusercontent.com/58510995/235732450-e23d929d-dbf8-4b61-ae60-34ad0ef3c2e2.png)
+
 ## [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
+
+![image](https://user-images.githubusercontent.com/58510995/235732589-71184bb3-ce5e-4692-86fd-422143fc4346.png)
+
+![image](https://user-images.githubusercontent.com/58510995/235732630-3ff4d6ee-c954-4435-a327-62e6f9688f8e.png)
+
+![image](https://user-images.githubusercontent.com/58510995/235732657-0ec94cde-418b-454d-96e7-7a6ed686f583.png)
+
+
+

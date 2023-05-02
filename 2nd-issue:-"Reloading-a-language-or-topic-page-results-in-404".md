@@ -2,6 +2,10 @@
 
 Issue Identification: [Reloading a language or topic page results in 404  #25](https://github.com/lucavallin/first-issue/issues/25)
 
+# Communication with the repo owner
+
+A lot of communication was made between us, as contributors, and the repository owner, as this repo is an active one (as seen on the ["Home"](https://github.com/tamiresviegas/Group_D_CES/wiki#contex) Page) 
+
 ### Description:
 
 **Problem:** In production (when the site is deployed statically), when a language-specific or topic-specific page is selected and reloaded, it returns 404 status.

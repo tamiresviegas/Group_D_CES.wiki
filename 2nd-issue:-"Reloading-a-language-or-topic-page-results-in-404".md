@@ -46,12 +46,12 @@ Issue Identification: [Reloading a language or topic page results in 404  #25](h
 
 # Index
 
-## Index 1 - delete prebuild parameter from  package.json
+## [Index 1 - delete prebuild parameter from  package.json](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
-## Index 2 - add images: {unoptimized: true} to next.config.js
+## [Index 2 - add images: {unoptimized: true} to next.config.js](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
-## Index 3 - launched server
+## [Index 3 - launched server](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
-## Index 4 - error execution: language
+## [Index 4 - error execution: language](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)
 
-## Index 5 - error execution: topic
+## [Index 5 - error execution: topic](https://github.com/tamiresviegas/Group_D_CES/wiki/2nd-issue:-%22Reloading-a-language-or-topic-page-results-in-404%22#description)

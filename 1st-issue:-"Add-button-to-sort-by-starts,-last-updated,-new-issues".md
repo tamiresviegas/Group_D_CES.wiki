@@ -4,8 +4,6 @@
 
 ### Description:
 
-**Problem:** 
-
 The repository chosen as described in the home on GitHub was FirstIssues, one of the 3 issues chosen was the functionality to sort the Issues on the screen by date, star and the internal Issues. The dynamics of the page was complicated to understand because the route worked with dynamic values and the structure adopted by the author did not redirect to the home page. To work according to the structure imposed by the author, it was necessary to create two ordering buttons and then click on the name FirstIssue again to redirect the home with the chosen ordering.
 
 # Requirements
@@ -40,10 +38,25 @@ Changed Files:
 
 # Fix Source Code
 
-{Describe the code you wrote to resolve the issue, packaging it as a patch file.}
+To add the new functionality it was necessary to change existing files and create 2.
+
+The first one was the order.json where the flag is located to turn off and on the ordering of the "last update" and "by star" function. [Index 1 - Create json with variables](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-1---create-json-with-variables)
+
+The second file created was SidebarOrder.tsx, following the pattern of nomenclatures proposed by the author of the code, in which was the creation of the buttons and the logic to turn off and on the ordering.
+
+Changed existing files:
+
+Sidebar.tsx file responsible for orchestrating function calls, it was necessary to add the new section of SidebarOrder.
+
+RepositoryList.tsx responsible for managing the list, the logic of the last visualization and sorting by star was added. Due to the new functionality, it was necessary to change 3 more files, as they all use the RepositoryList to map the result. The files changed were: language->[tag].tsx, topic->[tag].tsx and index.tsx
 
 # Submit the fix
 
 To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 8](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-8---pull-request-from-forked-repo).
+
+
+## [Index 1 - Create json with variables](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#fix-source-code)
+![image](https://user-images.githubusercontent.com/8641078/236329076-c1b10cbe-3853-4217-b74a-2959dbd43d7d.png)
+
 
 ## [Index 8 - Pull Request from Forked Repo](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#submit-the-fix)

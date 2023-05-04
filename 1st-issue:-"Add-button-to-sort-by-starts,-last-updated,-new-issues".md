@@ -52,7 +52,7 @@ RepositoryList.tsx responsible for managing the list, the logic of the last visu
 
 # Submit the fix
 
-To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 5](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-8---pull-request-from-forked-repo).
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 5](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-5---pull-request-from-forked-repo).
 
 
 ## [Index 1 - Create json with variables](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#fix-source-code)
@@ -70,5 +70,15 @@ To submit the fix the owners' repo was forked, cloned to the local computer, cha
 
 ## [Index 4 - Change files RepositoryList language topic index](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#fix-source-code)
 
+![image](https://user-images.githubusercontent.com/8641078/236343095-29dd0152-bead-4aa4-927d-19cf323d4b84.png)
+
+![image](https://user-images.githubusercontent.com/8641078/236343301-8d55f9e3-ddac-4ff7-85c2-501a5c63077e.png)
+
+![image](https://user-images.githubusercontent.com/8641078/236343351-d7ce5fb4-bd8b-46d6-b528-d27a3b406456.png)
+
+![image](https://user-images.githubusercontent.com/8641078/236343377-7075f100-1327-46f8-a8d4-3243f94973c2.png)
+
 
 ## [Index 5 - Pull Request from Forked Repo](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#submit-the-fix)
+
+![image](https://user-images.githubusercontent.com/8641078/236343467-10b0262a-a7ea-4fd0-b65d-6e84a3e39f11.png)

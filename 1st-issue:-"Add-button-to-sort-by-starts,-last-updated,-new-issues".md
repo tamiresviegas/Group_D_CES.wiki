@@ -42,21 +42,33 @@ To add the new functionality it was necessary to change existing files and creat
 
 The first one was the order.json where the flag is located to turn off and on the ordering of the "last update" and "by star" function. [Index 1 - Create json with variables](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-1---create-json-with-variables)
 
-The second file created was SidebarOrder.tsx, following the pattern of nomenclatures proposed by the author of the code, in which was the creation of the buttons and the logic to turn off and on the ordering.
+The second file created was SidebarOrder.tsx, following the pattern of nomenclatures proposed by the author of the code, in which was the creation of the buttons and the logic to turn off and on the ordering. [Index 2 - Create SidebarOrder](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-2---create-SidebarOrder)
 
 Changed existing files:
 
-Sidebar.tsx file responsible for orchestrating function calls, it was necessary to add the new section of SidebarOrder.
+Sidebar.tsx file responsible for orchestrating function calls, it was necessary to add the new section of SidebarOrder. [Index 3 - Change Sidebar](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-3---change-sidebar)
 
-RepositoryList.tsx responsible for managing the list, the logic of the last visualization and sorting by star was added. Due to the new functionality, it was necessary to change 3 more files, as they all use the RepositoryList to map the result. The files changed were: language->[tag].tsx, topic->[tag].tsx and index.tsx
+RepositoryList.tsx responsible for managing the list, the logic of the last visualization and sorting by star was added. Due to the new functionality, it was necessary to change 3 more files, as they all use the RepositoryList to map the result. The files changed were: language->[tag].tsx, topic->[tag].tsx and index.tsx [Index 4 - Change files RepositoryList language topic index](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-4---change-files-repositorylist-language-topic-index)
 
 # Submit the fix
 
-To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 8](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-8---pull-request-from-forked-repo).
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 5](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-8---pull-request-from-forked-repo).
 
 
 ## [Index 1 - Create json with variables](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#fix-source-code)
 ![image](https://user-images.githubusercontent.com/8641078/236329076-c1b10cbe-3853-4217-b74a-2959dbd43d7d.png)
 
+## [Index 2 - Create SidebarOrder](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#fix-source-code)
 
-## [Index 8 - Pull Request from Forked Repo](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#submit-the-fix)
+![image](https://user-images.githubusercontent.com/8641078/236341988-ae635a97-f30d-4554-bcac-0e9c61e31834.png)
+
+
+## [Index 3 - Change Sidebar](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#fix-source-code)
+
+![image](https://user-images.githubusercontent.com/8641078/236342525-6eeb80a9-0602-4257-ac3c-08ff3d9086fc.png)
+
+
+## [Index 4 - Change files RepositoryList language topic index](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#fix-source-code)
+
+
+## [Index 5 - Pull Request from Forked Repo](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#submit-the-fix)

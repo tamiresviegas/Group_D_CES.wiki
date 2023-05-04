@@ -34,7 +34,7 @@ Changed Files:
 
 # Design of the Fix
 
-{Do a short UML diagram that helps illustrate how you plan to fix the problem. You may use one or all UML diagrams (classes, sequence, states, etc.)}
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/8641078/236345674-7020df15-21d5-4306-a63b-8b8deb944351.png">
 
 # Fix Source Code
 

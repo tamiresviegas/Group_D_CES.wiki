@@ -1,5 +1,11 @@
 # Issue
 
+### Issue Identification: [Fix #32 Create Button order by start and date](https://github.com/lucavallin/first-issue/issues/32)
+
+### Description:
+
+**Problem:** 
+
 The repository chosen as described in the home on GitHub was FirstIssues, one of the 3 issues chosen was the functionality to sort the Issues on the screen by date, star and the internal Issues. The dynamics of the page was complicated to understand because the route worked with dynamic values and the structure adopted by the author did not redirect to the home page. To work according to the structure imposed by the author, it was necessary to create two ordering buttons and then click on the name FirstIssue again to redirect the home with the chosen ordering.
 
 # Requirements
@@ -38,4 +44,6 @@ Changed Files:
 
 # Submit the fix
 
-{Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.}
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 8](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue%3A-%22Add-button-to-sort-by-starts%2C-last-updated%2C-new-issues%22/_edit#index-8---pull-request-from-forked-repo).
+
+## [Index 8 - Pull Request from Forked Repo](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue%3A-%22Add-button-to-sort-by-starts%2C-last-updated%2C-new-issues%22/_edit#submit-the-fix)

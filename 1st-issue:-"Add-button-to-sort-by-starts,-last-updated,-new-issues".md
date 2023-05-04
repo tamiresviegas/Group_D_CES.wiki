@@ -44,6 +44,6 @@ Changed Files:
 
 # Submit the fix
 
-To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 8](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue%3A-%22Add-button-to-sort-by-starts%2C-last-updated%2C-new-issues%22/_edit#index-8---pull-request-from-forked-repo).
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 8](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#index-8---pull-request-from-forked-repo).
 
-## [Index 8 - Pull Request from Forked Repo](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue%3A-%22Add-button-to-sort-by-starts%2C-last-updated%2C-new-issues%22/_edit#submit-the-fix)
+## [Index 8 - Pull Request from Forked Repo](https://github.com/tamiresviegas/Group_D_CES/wiki/1st-issue:-%22Add-button-to-sort-by-starts,-last-updated,-new-issues%22#submit-the-fix)

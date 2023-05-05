@@ -10,6 +10,7 @@ Besides what was present in the issue, we also decided to implement an extra aut
 
 - Have a new page displaying only the filtered repositories
 - Having a search bar
+
 Extra
 - Autocomplete for the typed input
 

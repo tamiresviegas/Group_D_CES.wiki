@@ -32,7 +32,7 @@ Changed files:
 
 # Design of the Fix
 
-{Do a short UML diagram that helps illustrate how you plan to fix the problem. You may use one or all UML diagrams (classes, sequence, states, etc.)}
+![CES_Issue_StateMachine drawio](https://user-images.githubusercontent.com/80461074/236488696-34fb50ee-8bfc-4ac8-aac7-941844e2e9a4.png)
 
 # Fix Source Code
 

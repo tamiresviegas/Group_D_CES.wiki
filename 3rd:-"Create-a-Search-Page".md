@@ -1,6 +1,6 @@
 # Issue
 
-### Issue Identification: [Fix #32 Create search page](https://github.com/lucavallin/first-issue/issues/31)
+### Issue Identification: [Fix #31 Create search page](https://github.com/lucavallin/first-issue/issues/31)
 
 ### Description:
 

@@ -1,6 +1,8 @@
 # Issue
 
-{Identify the issue using the issue system of the project (GitHub, Bitbucket, Track, etc.), study it, and describe it very shortly, compiling the most relevant information you found about it.}
+In the issue "Create a Search Page" the goal would be to create a page that presents only the repositories that contain the query inserted, whether in name, languages, topics, issues, among others. For this, the default page was used, filtering only the repositories presented. 
+Not only did they have to be filtered but it was also necessary to create a search bar for the input of this query.
+Besides what was present in the issue, we also decided to implement an extra autocomplete feature which allows us to generate some suggestions as the user writes.
 
 # Requirements
 

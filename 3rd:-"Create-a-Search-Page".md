@@ -15,6 +15,7 @@ Extra
 - Autocomplete for the typed input
 
 The mandatory functionalities of the issue are represented in yellow.
+
 ![CES_Issue drawio](https://user-images.githubusercontent.com/80461074/236446766-ef8927ed-8cc2-49f9-a4a7-b6a9ce7698c4.png)
 
 # Source Code Files

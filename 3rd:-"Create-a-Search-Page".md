@@ -19,6 +19,20 @@ The mandatory functionalities of the issue are represented in yellow.
 
 ![CES_Issue drawio](https://user-images.githubusercontent.com/80461074/236446766-ef8927ed-8cc2-49f9-a4a7-b6a9ce7698c4.png)
 
+Top of the page with the search bar
+
+![Search Bar Top](https://user-images.githubusercontent.com/80461074/236489505-56f51c07-37fe-410d-b50a-68174f81b476.png)
+
+The SearchBar working with the autocomplete
+
+![Autocomplete](https://user-images.githubusercontent.com/80461074/236490671-b82e3c46-9e6e-4e94-a3f7-30b989b45c64.png)
+
+The Search page working with the user input
+
+![Search Page](https://user-images.githubusercontent.com/80461074/236490391-5f1f6c27-96ad-4ee2-96d6-f577a9b09804.png)
+
+ 
+
 # Source Code Files
 
 Changed files:

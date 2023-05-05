@@ -16,7 +16,14 @@ Extra
 
 # Source Code Files
 
-{List the names of the files and code fragments, directly and indirectly, involved with the issue.}
+Changed files:
+
+- first-issue\components\Layout.tsx
+- first-issue\components\Navbar.tsx
+- first-issue\package-lock.json
+- first-issue\package.json
+- first-issue\pages\SearchBar\[tag].tsx
+- first-issue\pages\search\[tag].tsx
 
 # Design of the Fix
 

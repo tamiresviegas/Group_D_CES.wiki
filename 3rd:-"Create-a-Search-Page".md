@@ -71,4 +71,4 @@ Besides this, it is also in this new component of the project where the autocomp
 
 # Submit the fix
 
-{Submit the fix to the project as a pull request or a patch, depending on how it is supposed to submit fixes in your project.}
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed.

@@ -8,6 +8,11 @@ Besides what was present in the issue, we also decided to implement an extra aut
 
 {If applicable, describe the application's requirements (web, mobile, desktop) underlying the issue in its context. You can tell it in the form of feature descriptions, user stories, use cases, and if applicable, add screenshots.}
 
+- Have a new page displaying only the filtered repositories
+- Having a search bar
+Extra
+- Autocomplete for the typed input
+
 # Source Code Files
 
 {List the names of the files and code fragments, directly and indirectly, involved with the issue.}

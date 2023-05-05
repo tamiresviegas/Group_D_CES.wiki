@@ -39,13 +39,16 @@ Changed files:
 To implement what has been described above some changes were necessary.
 
 **Search Page**
+
 Although the issue was still pending at the time we started the development of it, there was already some work done on it, however even the part that existed wasn't finished. For that were necessary some adjustments specially to fetch the query in a correct way.
 
 **Search Bar**
+
 After being reached the correct functioning of this page and this being properly stylized, it was then necessary the development of a Search Bar in order to make the connection between the initial page and the final page filtered by the intended query.
 For this a new file was created, the "SearchBar" where the input is received and later sent to the Search page.
 
 **Autocomplete**
+
 Besides this, it is also in this new component of the project where the autocomplete suggestions for the users are generated.
 
 # Submit the fix

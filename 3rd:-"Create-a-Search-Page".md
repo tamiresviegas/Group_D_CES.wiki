@@ -84,3 +84,8 @@ To submit the fix the owners' repo was forked, cloned to the local computer, cha
 ## [Index 3 - Navbar Changes]
 
 ![image](https://user-images.githubusercontent.com/80461074/236527903-21d3bb7b-5066-4d0c-bb97-d3483d6cd0cb.png)
+
+## [Index 4 - Pull Request]
+
+![image](https://user-images.githubusercontent.com/58510995/235790830-2ab31a3f-edc2-4a28-b875-bdf9a65c2295.png)
+![image](https://user-images.githubusercontent.com/58510995/235790850-ee070b86-1c22-440e-aa7b-72627a26875b.png)

@@ -72,3 +72,9 @@ Besides this, it is also in this new component of the project where the autocomp
 # Submit the fix
 
 To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed.
+
+## [Index 1 - Create Search Bar](https://user-images.githubusercontent.com/80461074/236527559-74961137-153c-414a-8459-eafe452908d0.png)
+
+## [Index 2 - Search Bar Autocomplete](https://user-images.githubusercontent.com/80461074/236527726-59551550-7bc0-4902-8172-d15ddbec5034.png)
+
+## [Index 3 - Navbar Changes](https://user-images.githubusercontent.com/80461074/236527903-21d3bb7b-5066-4d0c-bb97-d3483d6cd0cb.png)

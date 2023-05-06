@@ -63,20 +63,20 @@ Although the issue was still pending at the time we started the development of i
 **Search Bar**
 
 After being reached the correct functioning of this page and this being properly stylized, it was then necessary the development of a Search Bar in order to make the connection between the initial page and the final page filtered by the intended query.
-For this a new file was created that can be seen on the **[index 1]**, the "SearchBar" where the input is received and later sent to the Search page.
+For this a new file was created that can be seen on the [index 1](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#index-1---create-search-bar), the "SearchBar" where the input is received and later sent to the Search page.
 
 **Autocomplete**
 
-Besides this, it is also in this new component of the project where the autocomplete suggestions for the users are generated like can be seen on the **[index 2]**.
+Besides this, it is also in this new component of the project where the autocomplete suggestions for the users are generated like can be seen on the [index 2](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#index-2---search-bar-autocomplete).
 
 **Navbar**
 
-The Navbar file was also changed, like is possible to see on the **[index 3]**, in order to display the Search bar properly.
+The Navbar file was also changed, like is possible to see on the [index 3](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#index-3---navbar-changes), in order to display the Search bar properly.
 
 
 # Submit the fix
 
-To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the **[index 4]**
+To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the [index 4](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#index-4---pull-request)
 
 ## [Index 1 - Create Search Bar](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#fix-source-code)
 

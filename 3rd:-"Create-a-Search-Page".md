@@ -78,19 +78,19 @@ The Navbar file was also changed, like is possible to see on the **[index 3]**, 
 
 To submit the fix the owners' repo was forked, cloned to the local computer, changed (with the explained changes), and pushed to the remote forked repository. Once everything was ok a PR was performed. The PR can be seen in the **[index 4]**
 
-## [Index 1 - Create Search Bar]
+## [Index 1 - Create Search Bar](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#fix-source-code)
 
 ![image](https://user-images.githubusercontent.com/80461074/236527559-74961137-153c-414a-8459-eafe452908d0.png)
 
-## [Index 2 - Search Bar Autocomplete]
+## [Index 2 - Search Bar Autocomplete](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#fix-source-code)
 
 ![image](https://user-images.githubusercontent.com/80461074/236527726-59551550-7bc0-4902-8172-d15ddbec5034.png)
 
-## [Index 3 - Navbar Changes]
+## [Index 3 - Navbar Changes](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#fix-source-code)
 
 ![image](https://user-images.githubusercontent.com/80461074/236527903-21d3bb7b-5066-4d0c-bb97-d3483d6cd0cb.png)
 
-## [Index 4 - Pull Request]
+## [Index 4 - Pull Request](https://github.com/tamiresviegas/Group_D_CES/wiki/3rd:-%22Create-a-Search-Page%22#submit-the-fix)
 
 ![image](https://user-images.githubusercontent.com/58510995/235790830-2ab31a3f-edc2-4a28-b875-bdf9a65c2295.png)
 ![image](https://user-images.githubusercontent.com/58510995/235790850-ee070b86-1c22-440e-aa7b-72627a26875b.png)

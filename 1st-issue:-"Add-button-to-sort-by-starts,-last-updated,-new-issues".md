@@ -36,6 +36,7 @@ Changed Files:
 
 <img width="544" alt="image" src="https://user-images.githubusercontent.com/8641078/236345674-7020df15-21d5-4306-a63b-8b8deb944351.png">
 
+
 The illustrated state diagram shows how the sort button states work. When the user clicks on the order by date button, the button becomes active and the order by star button becomes inactive, but to activate the other button, it is also necessary to click on the home page of the site and thus click on the star button, after clicking on the star button, the button sort by date is inactive.
 
 # Fix Source Code

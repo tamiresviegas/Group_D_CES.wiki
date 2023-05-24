@@ -16,13 +16,20 @@ However it is perceptible that the increase of the dimension and of the function
 
 ### 1st Issue
 
-### 2st Issue - Overall
+### 2st Issue
 
-|                   |Scroe | Improvements|
+|                   |Score | Improvements|
 |:------------------|:-----|:------------|
-| Documentation     |   5  |    None     |                
+| Documentation     |   0  |    None     |                
 | Issue Description |   4  | For the bug issue it was hard to simulate. Should have steps to reproduce the error. |            
 | Source Code       |   5  |             |   
 | Community Support |   5  |             |    
 
 ### 3st Issue
+
+|                   |Score | Improvements|
+|:------------------|:-----|:------------|
+| Documentation     |   0  |    None     |                
+| Issue Description |   5  | Simple and direct description that made everything clear and easy to understand |            
+| Source Code       |   4  | Code easy to understand although there were some things left unfinished that were misleading |   
+| Community Support |   5  | Fast to reply and always ready to help |  

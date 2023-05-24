@@ -8,7 +8,15 @@ Even though the downside, the communication between us and the owner of the repo
 
 # 3rd Issue: Create a Search Page
 
+The whole process of creating a search page as well as creating the search bar and implementing the autocomplete was a relatively simple process, after understanding the framework itself. Something that contributed to this easier understanding of the code was, without a doubt, the fact that this project was relatively small.
+
+However it is perceptible that the increase of the dimension and of the functionalities in the repository will force the alteration of its basic operation once the list of repositories present in it is somewhat static which makes the consultation and listing of them somewhat inefficient as a filtering through a for loop and the filtering of the desired ones.
+
 # Overall 
+
+### 1st Issue
+
+### 2st Issue - Overall
 
 |                   |Scroe | Improvements|
 |:------------------|:-----|:------------|
@@ -16,3 +24,5 @@ Even though the downside, the communication between us and the owner of the repo
 | Issue Description |   4  | For the bug issue it was hard to simulate. Should have steps to reproduce the error. |            
 | Source Code       |   5  |             |   
 | Community Support |   5  |             |    
+
+### 3st Issue

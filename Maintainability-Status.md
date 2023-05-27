@@ -1,5 +1,6 @@
 # 1st Issue: Add button to sort by stars, last update, new issues
-
+Even though the code is really well organized it was hard to implement this functionality since we were not used to the language. The advantage was that, once we knew how to implement one button the other ones were not too difficult.
+Another difficulty we faces was the source code changes while developing this issue. Once we were ready to merge we noticed the owner had changed the structure of the code and for so we hade to reimplement/restructure the issue.
 
 # 2nd Issue: Reloading a language or topic page results in 404
 
@@ -15,6 +16,12 @@ However, it is perceptible that the increase of the dimension and of the functio
 # Overall 
 
 ### 1st Issue
+|                   |Score | Improvements|
+|:------------------|:-----|:------------|
+| Documentation     |   3  | ReadMe was the only documentation |                
+| Issue Description |   5  |  |            
+| Source Code       |   4  |             |   
+| Community Support |   5  |             |    
 
 ### 2st Issue
 
@@ -30,6 +37,6 @@ However, it is perceptible that the increase of the dimension and of the functio
 |                   |Score | Improvements|
 |:------------------|:-----|:------------|
 | Documentation     |   3  | ReasMe was the only documentation |                
-| Issue Description |   5  | Simple and direct description that made everything clear and easy to understand |            
+| Issue Description |   5  |  |            
 | Source Code       |   4  | Code easy to understand although there were some things left unfinished that were misleading |   
-| Community Support |   5  | Fast to reply and always ready to help |  
+| Community Support |   5  |  |  

@@ -20,7 +20,7 @@ However, it is perceptible that the increase of the dimension and of the functio
 
 |                   |Score | Improvements|
 |:------------------|:-----|:------------|
-| Documentation     |   0  |    None     |                
+| Documentation     |   3  | ReadMe was the only documentation |                
 | Issue Description |   4  | For the bug issue it was hard to simulate. Should have steps to reproduce the error. |            
 | Source Code       |   5  |             |   
 | Community Support |   5  |             |    
@@ -29,7 +29,7 @@ However, it is perceptible that the increase of the dimension and of the functio
 
 |                   |Score | Improvements|
 |:------------------|:-----|:------------|
-| Documentation     |   0  |    None     |                
+| Documentation     |   3  | ReasMe was the only documentation |                
 | Issue Description |   5  | Simple and direct description that made everything clear and easy to understand |            
 | Source Code       |   4  | Code easy to understand although there were some things left unfinished that were misleading |   
 | Community Support |   5  | Fast to reply and always ready to help |  

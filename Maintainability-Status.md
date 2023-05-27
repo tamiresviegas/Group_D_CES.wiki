@@ -10,7 +10,7 @@ Even though the downside, the communication between us and the owner of the repo
 
 The whole process of creating a search page as well as creating the search bar and implementing the autocomplete was a relatively simple process, after understanding the framework itself. Something that contributed to this easier understanding of the code was, without a doubt, the fact that this project was relatively small.
 
-However it is perceptible that the increase of the dimension and of the functionalities in the repository will force the alteration of its basic operation once the list of repositories present in it is somewhat static which makes the consultation and listing of them somewhat inefficient as a filtering through a for loop and the filtering of the desired ones.
+However, it is perceptible that the increase of the dimension and of the functionalities in the repository will force the alteration of its basic operation once the list of repositories present in it is somewhat static which makes the consultation and listing of them somewhat inefficient as a filtering through a for loop and the filtering of the desired ones.
 
 # Overall 
 
